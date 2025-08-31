@@ -1,0 +1,49 @@
+<section class="category">
+  <!-- Encabezado -->
+  <h2><%= category.charAt(0).toUpperCase() + category.slice(1) %></h2>
+  <p>
+    <% if (category === "polos") { %>
+      Polos exclusivos con diseños que todo desarrollador querrá lucir. Ideales para llevar el código a donde vayas.
+    <% } else if (category === "tazas") { %>
+      Tazas únicas para acompañar tus largas sesiones de código con café.
+    <% } else if (category === "stickers") { %>
+      Stickers para decorar tu laptop, escritorio y cuadernos de notas.
+    <% } %>
+  </p>
+
+  <!-- Contenedor principal (2 columnas) -->
+  <div class="category-layout">
+    <!-- Columna izquierda: Filtros -->
+    <aside class="filters">
+      <h3>Precio</h3>
+      <form method="get" action="/categories/<%= category %>">
+        <div class="filter-group">
+          <input type="number" name="min" placeholder="Min">
+          <input type="number" name="max" placeholder="Max">
+        </div>
+        <button type="submit" class="filter-btn">Filtrar Productos</button>
+      </form>
+    </aside>
+
+    <!-- Columna derecha: Productos -->
+    <div class="category-container">
+      <% if (products.length > 0) { %>
+        <% products.forEach(p => { %>
+          <div class="category-card" onclick="window.location='/product/<%= p.id %>'" style="cursor:pointer;">
+              <img src="<%= p.image %>" alt="<%= p.name %>">
+              <h3><%= p.name %></h3>
+              <p><%= p.comment %></p>
+              <p class="price">S/ <%= p.price.toFixed(2) %></p>
+
+              <form action="/cart/add/<%= p.id %>" method="post">
+                <input type="hidden" name="qty" value="1">
+                <button type="submit">Agregar al carrito</button>
+              </form>            
+          </div>
+        <% }) %>
+      <% } else { %>
+        <p>No hay productos en esta categoría.</p>
+      <% } %>
+    </div>
+  </div>
+</section>

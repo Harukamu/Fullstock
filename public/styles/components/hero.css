@@ -1,0 +1,44 @@
+.hero-container {
+  background-image: url("/images/Hero.jpg"); /* cambia por tu imagen */
+  background-size: cover;   /* para cubrir todo el ancho */
+  background-position: center; /* centrado */
+  height: 100vh; /* ocupa el alto de la pantalla, cámbialo según lo necesites */
+  display: flex;
+  justify-content: center;  /* centra horizontalmente */
+  align-items: center;      /* centra verticalmente */
+  text-align: center;       /* centra el texto */
+  color: white; /* asegura contraste sobre la imagen */
+  position: relative;
+}
+
+.hero-content {
+  max-width: 600px; /* para que no se extienda demasiado */
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.4); /* opcional: fondo semitransparente para mejor legibilidad */
+  border-radius: 12px; /* opcional */
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-lead {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #ff6600; /* cámbialo a tu color principal */
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.hero-button:hover {
+  background-color: #e55b00;
+}

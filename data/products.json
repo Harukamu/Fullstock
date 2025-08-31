@@ -1,0 +1,300 @@
+[
+  {
+    "id": "polo1",
+    "category": "polos",
+    "name": "Polo React",
+    "price": 20,
+    "comment": "Viste tu pasión por React con estilo y comodidad en cada línea de código.",
+    "shortDescription": "Algodón premium 100%",
+    "features": [
+      "Estampado resistente que mantiene sus colores vibrantes lavado tras lavado.", 
+      "Hecho de algodón suave que asegura comodidad y frescura. ",
+      "Costuras reforzadas para una mayor durabilidad.  ",
+      "Corte moderno que se adapta perfectamente al cuerpo." ,
+      "Unisex", "Tallas S-XL", "No destiñe" ],
+    "image": "/images/products/polo1.png"
+  },
+    {
+    "id": "polo2",
+    "category": "polos",
+    "name": "Polo JavaScript",
+    "price": 20, 
+    "comment": "Deja que tu amor por JavaScript hable a través de cada hilo de este polo.",
+    "shortDescription": "Algodón premium 100%",
+    "features": [
+      "Estampado resistente que mantiene sus colores vibrantes lavado tras lavado.", 
+      "Hecho de algodón suave que asegura comodidad y frescura. ",
+      "Costuras reforzadas para una mayor durabilidad.  ",
+      "Corte moderno que se adapta perfectamente al cuerpo." ,
+      "Unisex", "Tallas S-XL", "No destiñe" ],
+    "image": "/images/products/polo2.png"
+  },
+    {
+    "id": "polo3",
+    "category": "polos",
+    "name": "Polo Node.js",
+    "price": 20,
+    "comment": "Conéctate al estilo con este polo de Node.js, tan robusto como tu código.",
+    "shortDescription": "Algodón premium 100%",
+    "features": [
+      "Estampado resistente que mantiene sus colores vibrantes lavado tras lavado.", 
+      "Hecho de algodón suave que asegura comodidad y frescura. ",
+      "Costuras reforzadas para una mayor durabilidad.  ",
+      "Corte moderno que se adapta perfectamente al cuerpo." ,
+      "Unisex", "Tallas S-XL", "No destiñe" ],
+    "image": "/images/products/polo3.png"
+  },
+    {
+    "id": "polo4",
+    "category": "polos",
+    "name": "Polo TypeScript",
+    "price": 20,
+    "comment": "Tipa tu estilo con precisión: lleva tu pasión por TypeScript en cada hilo.",
+    "shortDescription": "Algodón premium 100%",
+    "features": [
+      "Estampado resistente que mantiene sus colores vibrantes lavado tras lavado.", 
+      "Hecho de algodón suave que asegura comodidad y frescura. ",
+      "Costuras reforzadas para una mayor durabilidad.  ",
+      "Corte moderno que se adapta perfectamente al cuerpo." ,
+      "Unisex", "Tallas S-XL", "No destiñe" ],
+    "image": "/images/products/polo4.png"
+  },
+    {
+    "id": "polo5",
+    "category": "polos",
+    "name": "Polo Backend Developer",
+    "price": 25,
+    "comment": "Domina el servidor con estilo: viste con orgullo tu título de Backend Developer.",
+    "shortDescription": "Algodón premium 100%",
+    "features": [
+      "Estampado resistente que mantiene sus colores vibrantes lavado tras lavado.", 
+      "Hecho de algodón suave que asegura comodidad y frescura. ",
+      "Costuras reforzadas para una mayor durabilidad.  ",
+      "Corte moderno que se adapta perfectamente al cuerpo." ,
+      "Unisex", "Tallas S-XL", "No destiñe" ],
+    "image": "/images/products/polo5.png"
+  },
+    {
+    "id": "polo6",
+    "category": "polos",
+    "name": "Polo Frontend Developer",
+    "price": 25,
+    "comment": "Construye experiencias con estilo: luce con orgullo tu polo de Frontend Developer.",
+    "shortDescription": "Algodón premium 100%",
+    "features": [
+      "Estampado resistente que mantiene sus colores vibrantes lavado tras lavado.", 
+      "Hecho de algodón suave que asegura comodidad y frescura. ",
+      "Costuras reforzadas para una mayor durabilidad.  ",
+      "Corte moderno que se adapta perfectamente al cuerpo." ,
+      "Unisex", "Tallas S-XL", "No destiñe" ],
+    "image": "/images/products/polo6.png"
+  },
+  {
+    "id": "polo7",
+    "category": "polos",
+    "name": "Polo Full-Stack Developer",
+    "price": 25,
+    "comment": "Domina ambos mundos con estilo: lleva tu título de FullStack Developer en cada línea de tu look.",
+    "shortDescription": "Algodón premium 100%",
+    "features": [
+      "Estampado resistente que mantiene sus colores vibrantes lavado tras lavado.", 
+      "Hecho de algodón suave que asegura comodidad y frescura. ",
+      "Costuras reforzadas para una mayor durabilidad.  ",
+      "Corte moderno que se adapta perfectamente al cuerpo." ,
+      "Unisex", "Tallas S-XL", "No destiñe" ],
+    "image": "/images/products/polo7.png"
+  },
+  
+    {
+    "id": "polo8",
+    "category": "polos",
+    "name": "Polo It's A Feature",
+    "price": 15,
+    "comment": "Cuando el bug se convierte en arte: lleva con orgullo tu polo 'It's a feature'.",
+    "shortDescription": "Algodón premium 100%",
+    "features": [
+      "Estampado resistente que mantiene sus colores vibrantes lavado tras lavado.", 
+      "Hecho de algodón suave que asegura comodidad y frescura. ",
+      "Costuras reforzadas para una mayor durabilidad.  ",
+      "Corte moderno que se adapta perfectamente al cuerpo." ,
+      "Unisex", "Tallas S-XL", "No destiñe" ],
+    "image": "/images/products/polo8.png"
+  },
+    {
+    "id": "polo9",
+    "category": "polos",
+    "name": "Polo It Works On My Machine",
+    "price": 15,
+    "comment": "El clásico del desarrollador: presume tu confianza con 'It works on my machine'.",
+    "shortDescription": "Algodón premium 100%",
+    "features": [
+      "Estampado resistente que mantiene sus colores vibrantes lavado tras lavado.", 
+      "Hecho de algodón suave que asegura comodidad y frescura. ",
+      "Costuras reforzadas para una mayor durabilidad.  ",
+      "Corte moderno que se adapta perfectamente al cuerpo." ,
+      "Unisex", "Tallas S-XL", "No destiñe" ],
+    "image": "/images/products/polo9.png"
+  },
+  {
+    "id": "taza1",
+    "category": "tazas",
+    "name": "Taza Dev",
+    "price": 28.5,
+    "shortDescription": "Cerámica resistente",
+    "features": ["350ml", "Apta microondas", "Impresión duradera"],
+    "image": "/images/products/taza1.jpg"
+  },
+    {
+    "id": "taza2",
+    "category": "tazas",
+    "name": "Taza Code",
+    "price": 35.3,
+    "shortDescription": "Cerámica resistente",
+    "features": ["350ml", "Apta microondas", "Impresión duradera"],
+    "image": "/images/products/taza2.jpg"
+  },
+  {
+    "id": "taza3",
+    "category": "tazas",
+    "name": "Taza Coding",
+    "price": 25.5,
+    "shortDescription": "Cerámica resistente",
+    "features": ["350ml", "Apta microondas", "Impresión duradera"],
+    "image": "/images/products/taza3.jpg"
+  },
+  {
+    "id": "taza4",
+    "category": "tazas",
+    "name": "Taza Coffee",
+    "price": 24.9,
+    "shortDescription": "Cerámica resistente",
+    "features": ["350ml", "Apta microondas", "Impresión duradera"],
+    "image": "/images/products/taza4.jpg"
+  },
+    {
+    "id": "taza5",
+    "category": "tazas",
+    "name": "Taza Error",
+    "price": 22,
+    "shortDescription": "Cerámica resistente",
+    "features": ["350ml", "Apta microondas", "Impresión duradera"],
+    "image": "/images/products/taza5.jpg"
+  },
+  {
+    "id": "taza6",
+    "category": "tazas",
+    "name": "Taza Coffee Break",
+    "price": 33,
+    "shortDescription": "Cerámica resistente",
+    "features": ["350ml", "Apta microondas", "Impresión duradera"],
+    "image": "/images/products/taza6.jpg"
+  },
+  {
+    "id": "taza7",
+    "category": "tazas",
+    "name": "Taza true",
+    "price": 40,
+    "shortDescription": "Cerámica resistente",
+    "features": ["350ml", "Apta microondas", "Impresión duradera"],
+    "image": "/images/products/taza7.jpg"
+  },
+    {
+    "id": "taza8",
+    "category": "tazas",
+    "name": "Taza Programmer",
+    "price": 24.9,
+    "shortDescription": "Cerámica resistente",
+    "features": ["350ml", "Apta microondas", "Impresión duradera"],
+    "image": "/images/products/taza8.jpg"
+  },
+  {
+    "id": "taza9",
+    "category": "tazas",
+    "name": "Taza Designer",
+    "price": 24.9,
+    "shortDescription": "Cerámica resistente",
+    "features": ["350ml", "Apta microondas", "Impresión duradera"],
+    "image": "/images/products/taza9.jpg"
+  },
+  {
+    "id": "sticker1",
+    "category": "stickers",
+    "name": "Sticker Github",
+    "price": 8,
+    "shortDescription": "Vinilo troquelado",
+    "features": ["Resistente al agua", "Mate", "8cm"],
+    "image": "/images/products/sticker1.jpg"
+  },
+    {
+    "id": "sticker2",
+    "category": "stickers",
+    "name": "Sticker Code",
+    "price": 7,
+    "shortDescription": "Vinilo troquelado",
+    "features": ["Resistente al agua", "Mate", "8cm"],
+    "image": "/images/products/sticker2.jpg"
+  },
+    {
+    "id": "sticker3",
+    "category": "stickers",
+    "name": "Sticker {}",
+    "price": 15,
+    "shortDescription": "Vinilo troquelado",
+    "features": ["Resistente al agua", "Mate", "8cm"],
+    "image": "/images/products/sticker3.jpg"
+  },
+  {
+    "id": "sticker4",
+    "category": "stickers",
+    "name": "Sticker </>",
+    "price": 5,
+    "shortDescription": "Vinilo troquelado",
+    "features": ["Resistente al agua", "Mate", "8cm"],
+    "image": "/images/products/sticker4.jpg"
+  },
+    {
+    "id": "sticker5",
+    "category": "stickers",
+    "name": "Sticker Coffee",
+    "price": 10,
+    "shortDescription": "Vinilo troquelado",
+    "features": ["Resistente al agua", "Mate", "8cm"],
+    "image": "/images/products/sticker5.jpg"
+  },
+    {
+    "id": "sticker6",
+    "category": "stickers",
+    "name": "Sticker CodeTalk",
+    "price": 8,
+    "shortDescription": "Vinilo troquelado",
+    "features": ["Resistente al agua", "Mate", "8cm"],
+    "image": "/images/products/sticker6.jpg"
+  },
+  {
+    "id": "sticker7",
+    "category": "stickers",
+    "name": "Sticker coding",
+    "price": 6,
+    "shortDescription": "Vinilo troquelado",
+    "features": ["Resistente al agua", "Mate", "8cm"],
+    "image": "/images/products/sticker7.jpg"
+  },
+    {
+    "id": "sticker8",
+    "category": "stickers",
+    "name": "Sticker {coding}",
+    "price": 4,
+    "shortDescription": "Vinilo troquelado",
+    "features": ["Resistente al agua", "Mate", "8cm"],
+    "image": "/images/products/sticker8.jpg"
+  },
+    {
+    "id": "sticker9",
+    "category": "stickers",
+    "name": "Sticker Hello World",
+    "price": 15,
+    "shortDescription": "Vinilo troquelado",
+    "features": ["Resistente al agua", "Mate", "8cm"],
+    "image": "/images/products/sticker9.jpg"
+  }
+]

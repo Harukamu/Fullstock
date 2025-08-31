@@ -1,0 +1,56 @@
+<section class="checkout-container">
+  <!-- Columna izquierda: Formulario -->
+  <div class="checkout-left">
+    <form action="/thanks" method="post" class="checkout-form">
+      <h2>Información de contacto</h2>
+      <label for="email">Correo</label>
+      <input id="email" name="email" type="email" placeholder="Correo" required>
+
+      <h2>Información de envío</h2>
+      <label for="name">Nombre</label>
+      <input id="name" name="name" placeholder="Nombre" required>
+
+      <label for="company">Compañía</label>
+      <input id="company" name="company" placeholder="Compañía" required>
+
+      <label for="address">Dirección</label>
+      <input id="address" name="address" placeholder="Dirección" required>
+
+      <label for="city">Ciudad</label>
+      <input id="city" name="city" placeholder="Ciudad" required>
+
+      <label for="place">Provincia/Estado</label>
+      <input id="place" name="place" placeholder="Provincia/Estado" required>
+
+      <label for="zip">Código postal</label>
+      <input id="zip" name="zip" placeholder="Código postal" required>
+
+      <label for="number">Teléfono</label>
+      <input id="number" name="number" placeholder="Teléfono" required>
+
+      <button type="submit" class="btn-primary">Confirmar Orden</button>
+    </form>
+  </div>
+
+  <!-- Columna derecha: Resumen de la orden -->
+  <div class="checkout-right">
+    <h2>Resumen de la orden</h2>
+    <ul class="order-summary">
+      <% cartItems.forEach(item => { %>
+        <li class="order-item">
+          <img src="<%= item.image %>" alt="<%= item.name %>" class="order-thumb">
+          <div class="order-details">
+            <span class="order-name"><%= item.name %></span>
+            <small class="order-subtotal">
+              <%= item.qty %> x S/ <%= item.price.toFixed(2) %> = 
+              <strong>S/ <%= (item.price * item.qty).toFixed(2) %></strong>
+            </small>
+          </div>
+        </li>
+      <% }) %>
+    </ul>
+    <div class="order-total">
+      <strong>Total:</strong> S/ <%= total.toFixed(2) %>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,24 @@
+<section class="container product-view">
+  <div class="product-media">
+    <img src="<%= product.image %>" alt="<%= product.name %>">
+  </div>
+  <div class="product-info">
+    <h1><%= product.name %></h1>
+    <p class="short-desc"><%= product.shortDescription %></p>
+    <p class="price">S/ <%= product.price.toFixed(2) %></p>
+    <p class="comment"><%= product.comment %></p>
+    <form action="/cart/add/<%= product.id %>" method="post">
+      <label>Cantidad:
+        <input type="number" min="1" name="qty" value="1" />
+      </label>
+      <button type="submit">Agregar al Carrito</button>
+    </form>
+    <h4>Características</h4>
+    <ul>
+      <% product.features.forEach(f => { %>
+        <li><%= f %></li>
+      <% }) %>
+    </ul>
+
+  </div>
+</section>

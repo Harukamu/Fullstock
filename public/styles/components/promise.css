@@ -1,0 +1,36 @@
+.promises {
+    background-color:#ffff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.promises h2 {
+  margin-bottom: 2rem;
+}
+
+.promise-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.promise-box {
+  max-width: 220px;
+  text-align: center;
+}
+
+.promise-box img {
+  width: 50px;
+  margin-bottom: 1rem;
+}
+
+.promise-box h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.promise-box p {
+  font-size: 0.9rem;
+  color: #555;
+}

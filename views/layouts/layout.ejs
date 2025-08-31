@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title><%= typeof title !== "undefined" ? title : "FullStock" %></title>
+  <link rel="stylesheet" href="/styles/index.css">
+  <link rel="stylesheet" href="/styles/components/navbar.css">
+  <link rel="stylesheet" href="/styles/components/footer.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <% if (typeof pageCSS !== "undefined") { %>
+  <% if (Array.isArray(pageCSS)) { %>
+    <% pageCSS.forEach(css => { %>
+      <link rel="stylesheet" href="<%= css %>">
+    <% }) %>
+  <% } else { %>
+    <link rel="stylesheet" href="<%= pageCSS %>">
+  <% } %>
+<% } %> 
+
+</head>
+<body>
+  <%- include("../partials/navbar") %>
+
+  <main>
+    <%- body %> <!-- express-ejs-layouts inyecta el contenido de cada vista -->
+  </main>
+
+  <%- include("../partials/footer") %>
+</body>
+</html>

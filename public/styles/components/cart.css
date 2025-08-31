@@ -1,0 +1,127 @@
+/* === CART PAGE STYLE === */
+.cart-page {
+  max-width: 650px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.cart-page h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  color: #111;
+}
+
+/* Lista */
+.cart-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.cart-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-right: 1rem;
+}
+
+.cart-item div {
+  flex: 1;
+  margin-left: 1rem;
+}
+
+.cart-item h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.cart-item p {
+  margin: .3rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #444;
+}
+
+/* Qty controls */
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qty-controls form {
+  display: inline;
+}
+
+.qty-display {
+  font-weight: bold;
+  min-width: 20px;
+  text-align: center;
+}
+
+/* Eliminar ítem */
+.btn-trash {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #666;
+  transition: color .2s ease;
+}
+
+.btn-trash:hover {
+  color: #e53935;
+}
+
+/* Summary */
+.cart-summary {
+  border-top: 1px solid #eee;
+  padding-top: 1rem;
+  margin-top: 1rem;
+  text-align: right;
+}
+
+.cart-summary p {
+  font-size: 1.1rem;
+  margin: 0;
+  color: #333;
+}
+
+/* Botón principal */
+.btn-primary {
+  display: block;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.9rem;
+  background: #5a54f6;
+  color: #fff;
+  text-align: center;
+  font-weight: 500;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background .2s ease;
+}
+
+.btn-primary:hover {
+  background: #4338ca;
+}
